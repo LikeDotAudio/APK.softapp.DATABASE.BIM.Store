@@ -14,3 +14,6 @@ index.html ── js/app.js ──┬── js/logic.js   pure: hash ⇄ state, 
 - **Product.** `/parts/<id>` first; the maker record and a "more from this maker" shelf follow without blocking. Ports are grouped by `block` (the panel section), else `group`, else side. Downloads fetch to a blob so the file gets a proper name, falling back to opening the URL.
 - **API base.** `resolveApiBase(location.search, localStorage)` — `?api=` wins and is remembered; storage access is wrapped so a blocked store still works.
 - **Writes.** `PUT`/`DELETE` through `api.save` / `api.remove`; errors are sentences from `describeError` (401 → the bench credential).
+- **The library picker.** `js/bimLibrary.js` (contract `apk.bim.library@1`) is the shared loader, button and drag target for the BIM library picker.
+- **Live devices.** `showLive()` in `js/app.js` asks which bench devices are this part and offers to open their panel.
+- **App description.** `js/app.js` calls `APKSoftapp.describe` with the problem codes; `js/api.js` `problemCode()` maps HTTP statuses to them.

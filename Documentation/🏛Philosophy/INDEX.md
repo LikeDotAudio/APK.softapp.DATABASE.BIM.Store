@@ -7,5 +7,6 @@ The principles this code keeps, each pointed at the code that keeps it.
 <!-- wiki:index -->
 | Page | What |
 |---|---|
+| [CHARACTER.md](CHARACTER.md) | DATABASE.BIM.Store character |
 | [PRINCIPLES.md](PRINCIPLES.md) | Principles — DATABASE.BIM.Store |
 <!-- /wiki:index -->
